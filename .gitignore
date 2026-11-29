@@ -1,4 +1,4 @@
 data/
 models/*.pt
 __pycache__/
-*.pyc
+*.pycreports/scada_log_*.csv
